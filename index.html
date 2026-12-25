@@ -11,7 +11,47 @@
 <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta name="bingbot" content="index, follow">
 <meta name="author" content="Zulqarnain">
+<meta name="google-site-verification" content="BqFPZhYwOSZxG_tzRs9BNpSP1T2TBNHeqzUhtPyIxjI">
 <meta name="referrer" content="strict-origin-when-cross-origin">
+<script>
+/* Google Analytics 4 (G-JH3GDQMR2M) — consent defaults first, commands
+   queued in dataLayer immediately, gtag.js library loaded on idle (or
+   first interaction) so it never blocks first paint. Queued page_view
+   and docsoftTrack events are processed when the library arrives. */
+window.dataLayer = window.dataLayer || [];
+function gtag(){ window.dataLayer.push(arguments); }
+window.gtag = gtag;
+gtag('consent', 'default', {
+  ad_storage: 'denied',
+  ad_user_data: 'denied',
+  ad_personalization: 'denied',
+  analytics_storage: 'granted'
+});
+gtag('set', 'ads_data_redaction', true);
+gtag('js', new Date());
+gtag('config', 'G-JH3GDQMR2M', { send_page_view: true, anonymize_ip: true });
+(function () {
+  var loaded = false;
+  function loadGtag() {
+    if (loaded) return;
+    loaded = true;
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-JH3GDQMR2M';
+    document.head.appendChild(s);
+  }
+  if ('requestIdleCallback' in window) {
+    window.requestIdleCallback(loadGtag, { timeout: 2000 });
+  } else if (document.readyState === 'complete') {
+    window.setTimeout(loadGtag, 0);
+  } else {
+    window.addEventListener('load', function () { window.setTimeout(loadGtag, 0); }, { once: true });
+  }
+  ['pointerdown', 'keydown', 'touchstart'].forEach(function (type) {
+    window.addEventListener(type, loadGtag, { once: true, passive: true });
+  });
+})();
+</script>
 <meta name="geo.region" content="PK-PB">
 <meta name="geo.placename" content="Gujranwala, Pakistan">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#faf7f0">
@@ -19,29 +59,34 @@
 <link rel="alternate" hreflang="en-pk" href="https://docsoft.pages.dev/">
 <link rel="alternate" hreflang="x-default" href="https://docsoft.pages.dev/">
 <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml">
+<link rel="dns-prefetch" href="https://www.googletagmanager.com">
 <link rel="dns-prefetch" href="https://wa.me">
 <link rel="dns-prefetch" href="https://www.fiverr.com">
 <link rel="dns-prefetch" href="https://github.com">
 <!--
   ============================================================
   DOC SOFT — ANALYTICS & SEARCH VERIFICATION CONFIG (free stack)
-  No third-party tracker is loaded until a real ID is injected
-  at deploy time. Do NOT paste placeholder IDs into script srcs.
-  Privacy-first: no cookies set by this page, no cookie banner,
+  Installed: Google Search Console verification + GA4 (below).
+  Still placeholders: Bing, Clarity, Umami — do NOT paste
+  placeholder IDs into script srcs; inject real IDs at deploy.
+  Privacy: ad consent denied by default, analytics granted,
   no personal text (brief name/details) is ever sent to analytics.
 
-  1) GOOGLE SEARCH CONSOLE (indexing — do this first)
-     Verify property https://docsoft.pages.dev/ , then submit
-     https://docsoft.pages.dev/sitemap.xml
-     Verification meta (uncomment + fill at deploy):
-     <meta name="google-site-verification" content="REPLACE_WITH_SEARCH_CONSOLE_TOKEN">
+  1) GOOGLE SEARCH CONSOLE (indexing) — INSTALLED
+     google-site-verification meta is live in <head> above.
+     Property: https://docsoft.pages.dev/
+     Sitemap to submit: https://docsoft.pages.dev/sitemap.xml
 
   2) BING WEBMASTER TOOLS (indexing, imports from Search Console)
      <meta name="msvalidate.01" content="REPLACE_WITH_BING_TOKEN">
 
-  3) GOOGLE ANALYTICS 4 (free) — GA4_MEASUREMENT_ID = G-XXXXXXXXXX
-     At deploy, load: https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX
-     then gtag('config','G-XXXXXXXXXX'). Events below auto-forward.
+  3) GOOGLE ANALYTICS 4 (free) — INSTALLED, ID G-JH3GDQMR2M
+     gtag.js loads async on idle/first interaction (see <head>);
+     consent defaults + config are queued before it arrives.
+     In GA4 Admin, mark as key events: whatsapp_click,
+     call_click, brief_submit. If GTM is ever added reading the
+     same dataLayer events, remove the direct gtag forwarding in
+     docsoftTrack first or events will double-count.
 
   4) MICROSOFT CLARITY (free heatmaps/session replay) — CLARITY_PROJECT_ID
      At deploy, load the Clarity tag with the real project ID.
@@ -701,11 +746,11 @@ footer{border-top:1px solid var(--line);padding:36px 0 44px}
 })();
 </script>
 <script>
-/* Doc Soft analytics event layer — privacy-first, cookieless, provider-agnostic.
-   Forwards to whichever free provider is loaded at deploy (GA4/GTM via
-   dataLayer + gtag, Microsoft Clarity, Umami). No provider = events queue
-   harmlessly in dataLayer. Never blocks navigation; never sends brief
-   name/details or any personal text. Config placeholders: see <head>. */
+/* Doc Soft analytics event layer — privacy-first, provider-agnostic.
+   Forwards every event to dataLayer + GA4 gtag (G-JH3GDQMR2M, queued
+   until gtag.js loads on idle), and to Microsoft Clarity / Umami if
+   they are injected later. Never blocks navigation; never sends brief
+   name/details or any personal text. Tracker config: see <head>. */
 (function () {
   'use strict';
   window.dataLayer = window.dataLayer || [];
@@ -725,7 +770,9 @@ footer{border-top:1px solid var(--line);padding:36px 0 44px}
   }
   window.docsoftTrack = docsoftTrack;
 
-  docsoftTrack('page_view', { page_title: document.title });
+  /* page_view: GA4 config (send_page_view:true) sends it, so only push
+     the dataLayer copy here — forwarding via gtag too would double-count. */
+  try { window.dataLayer.push({ event: 'page_view', page_title: document.title, page_path: window.location.pathname }); } catch (e) {}
 
   /* --- Brief context: type + timeline ONLY, never name/details --- */
   function briefParams() {
