@@ -12,6 +12,7 @@
 <meta name="bingbot" content="index, follow">
 <meta name="author" content="Zulqarnain">
 <meta name="google-site-verification" content="BqFPZhYwOSZxG_tzRs9BNpSP1T2TBNHeqzUhtPyIxjI">
+<meta name="msvalidate.01" content="F59C0C0332A4123880939826B59CFC7C">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <script>
 /* Google Analytics 4 (G-JH3GDQMR2M) — consent defaults first, commands
@@ -52,6 +53,40 @@ gtag('config', 'G-JH3GDQMR2M', { send_page_view: true, anonymize_ip: true });
   });
 })();
 </script>
+<script>
+/* Microsoft Clarity (zyi6kgb67i) — heatmaps/session replay. Queue stub
+   defined immediately so docsoftTrack clarity('event', ...) calls are
+   captured; tag library loaded on idle (or first interaction) like GA4
+   so it never blocks first paint. Consent: ad storage denied,
+   analytics storage granted. */
+(function () {
+  window.clarity = window.clarity || function () {
+    (window.clarity.q = window.clarity.q || []).push(arguments);
+  };
+  try {
+    window.clarity('consentv2', { ad_Storage: 'denied', analytics_Storage: 'granted' });
+  } catch (e) {}
+  var loaded = false;
+  function loadClarity() {
+    if (loaded) return;
+    loaded = true;
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.clarity.ms/tag/zyi6kgb67i';
+    document.head.appendChild(s);
+  }
+  if ('requestIdleCallback' in window) {
+    window.requestIdleCallback(loadClarity, { timeout: 2000 });
+  } else if (document.readyState === 'complete') {
+    window.setTimeout(loadClarity, 0);
+  } else {
+    window.addEventListener('load', function () { window.setTimeout(loadClarity, 0); }, { once: true });
+  }
+  ['pointerdown', 'keydown', 'touchstart'].forEach(function (type) {
+    window.addEventListener(type, loadClarity, { once: true, passive: true });
+  });
+})();
+</script>
 <meta name="geo.region" content="PK-PB">
 <meta name="geo.placename" content="Gujranwala, Pakistan">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#faf7f0">
@@ -60,14 +95,15 @@ gtag('config', 'G-JH3GDQMR2M', { send_page_view: true, anonymize_ip: true });
 <link rel="alternate" hreflang="x-default" href="https://docsoft.pages.dev/">
 <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml">
 <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+<link rel="dns-prefetch" href="https://www.clarity.ms">
 <link rel="dns-prefetch" href="https://wa.me">
 <link rel="dns-prefetch" href="https://www.fiverr.com">
 <link rel="dns-prefetch" href="https://github.com">
 <!--
   ============================================================
   DOC SOFT — ANALYTICS & SEARCH VERIFICATION CONFIG (free stack)
-  Installed: Google Search Console verification + GA4 (below).
-  Still placeholders: Bing, Clarity, Umami — do NOT paste
+  Installed: Google Search Console + Bing verification, GA4,
+  Microsoft Clarity (below). Still placeholder: Umami — do NOT paste
   placeholder IDs into script srcs; inject real IDs at deploy.
   Privacy: ad consent denied by default, analytics granted,
   no personal text (brief name/details) is ever sent to analytics.
@@ -77,8 +113,9 @@ gtag('config', 'G-JH3GDQMR2M', { send_page_view: true, anonymize_ip: true });
      Property: https://docsoft.pages.dev/
      Sitemap to submit: https://docsoft.pages.dev/sitemap.xml
 
-  2) BING WEBMASTER TOOLS (indexing, imports from Search Console)
-     <meta name="msvalidate.01" content="REPLACE_WITH_BING_TOKEN">
+  2) BING WEBMASTER TOOLS (indexing) — INSTALLED
+     msvalidate.01 meta is live in <head> above.
+     Sitemap to submit: https://docsoft.pages.dev/sitemap.xml
 
   3) GOOGLE ANALYTICS 4 (free) — INSTALLED, ID G-JH3GDQMR2M
      gtag.js loads async on idle/first interaction (see <head>);
@@ -88,8 +125,9 @@ gtag('config', 'G-JH3GDQMR2M', { send_page_view: true, anonymize_ip: true });
      same dataLayer events, remove the direct gtag forwarding in
      docsoftTrack first or events will double-count.
 
-  4) MICROSOFT CLARITY (free heatmaps/session replay) — CLARITY_PROJECT_ID
-     At deploy, load the Clarity tag with the real project ID.
+  4) MICROSOFT CLARITY (free heatmaps/session replay) — INSTALLED,
+     project zyi6kgb67i. Tag loads async on idle/first interaction
+     (see <head>); consentv2 ad denied / analytics granted.
      Custom events below auto-forward via clarity('event', name).
 
   5) UMAMI (free, cookieless, privacy-first) — UMAMI_WEBSITE_ID (UUID)
