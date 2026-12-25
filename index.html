@@ -330,6 +330,7 @@ section{padding:clamp(56px,8vw,104px) 0;border-top:1px solid var(--line)}
 .rows li.result .v{font-weight:600}
 @media(max-width:520px){.rows .k{flex-basis:104px}}
 .work-cta{margin-top:8px}
+.tool-links{display:flex;flex-direction:column;align-items:flex-start;gap:4px}
 .stamp{display:inline-block;margin-top:24px;border:1px solid var(--gold-bright);color:var(--gold);padding:7px 12px;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase}
 .work-repeat{margin-top:clamp(36px,5vw,56px);padding-top:28px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px}
 .work-repeat p{margin:0;color:var(--ink-2);max-width:44ch;text-wrap:pretty}
@@ -490,7 +491,7 @@ footer{border-top:1px solid var(--line);padding:36px 0 44px}
         <p class="loc-line mono">Gujranwala, Pakistan · Working worldwide · Urdu / English</p>
       </div>
     </div>
-    <p class="proof"><strong>A live shop website and management system in daily counter use</strong> · Fiverr seller for about three years · Working with clients worldwide.</p>
+    <p class="proof"><strong>A live shop website and management system in daily counter use</strong> · Four live free document tools for KGMA students · Fiverr seller for about three years · Working with clients worldwide.</p>
   </div>
 
   <section id="work" aria-labelledby="work-h">
@@ -531,11 +532,35 @@ footer{border-top:1px solid var(--line);padding:36px 0 44px}
             <li><span class="k">Anywhere</span><span class="v">Mobile-responsive and installable as an app, so the shop runs from the counter or a phone.</span></li>
             <li><span class="k">Technologies</span><span class="v">Web app on Cloudflare Workers with a Cloudflare D1 (SQL) database, installable as a PWA.</span></li>
             <li><span class="k">Different</span><span class="v">Counter privacy and internal costs are built into the workflow itself: figures hide from staff and from clients watching the screen, rather than relying on people to be careful.</span></li>
+            <li><span class="k">Branding</span><span class="v">“Powered by Doc Soft” branding is clickable across the login screen, bills and receipts, linking back to this site.</span></li>
             <li class="result"><span class="k">Result</span><span class="v">Paper book replaced. Billing, stock, staff roles and profit reports in one login, used daily at the counter.</span></li>
           </ul>
           <div class="work-cta">
             <a class="text-link" data-track="case_study_click" data-project="Smart Advertising finance app" data-location="work" href="https://app.smartadvertising.workers.dev" target="_blank" rel="noopener">Open the Smart Advertising app (staff login) <span class="arr" aria-hidden="true">↗</span></a>
             <br><span class="stamp">Powered by Doc Soft</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="work reveal">
+        <div class="work-top mono"><span class="kind">KGMA Document Tools — Education</span><span>Live · Free tools</span></div>
+        <h3>KGMA Document Tools</h3>
+        <p class="desc">Four free document tools for Kyrgyz State Medical Academy students, redesigned and cross-linked so each one is a tap away from the others.</p>
+        <div class="work-grid">
+          <ul class="rows">
+            <li><span class="k">Problem</span><span class="v">Students needed draft letters and certificates in a consistent format, re-entering the same personal details for every document.</span></li>
+            <li><span class="k">Built</span><span class="v">Four live tools — an LOR generator, a certificates bundle, an MOI certificate and a character certificate — each with a live A4 preview and PDF download, smart date, batch and name logic, details carried between tools, a mobile-friendly layout and help in Urdu.</span></li>
+            <li><span class="k">Privacy</span><span class="v">Passport numbers and dates of birth are never saved.</span></li>
+            <li><span class="k">Technologies</span><span class="v">HTML, CSS and JavaScript, hosted on Netlify with source on GitHub.</span></li>
+            <li><span class="k">Drafts</span><span class="v">The tools generate drafts for review, not official documents. Students still check every detail before submitting anything to the academy.</span></li>
+            <li class="result"><span class="k">Result</span><span class="v">Students can generate their draft documents themselves, anytime, instead of starting from a blank page.</span></li>
+          </ul>
+          <div class="work-cta tool-links">
+            <a class="text-link" data-track="case_study_click" data-project="KGMA LOR Generator" data-location="work" href="https://kgma.netlify.app" target="_blank" rel="noopener">LOR Generator <span class="arr" aria-hidden="true">↗</span></a>
+            <a class="text-link" data-track="case_study_click" data-project="KGMA Certificates bundle" data-location="work" href="https://kgmaessential.netlify.app" target="_blank" rel="noopener">Certificates bundle <span class="arr" aria-hidden="true">↗</span></a>
+            <a class="text-link" data-track="case_study_click" data-project="KGMA MOI Certificate" data-location="work" href="https://kgmamoi.netlify.app" target="_blank" rel="noopener">MOI Certificate <span class="arr" aria-hidden="true">↗</span></a>
+            <a class="text-link" data-track="case_study_click" data-project="KGMA Character Certificate" data-location="work" href="https://kgmacharacter.netlify.app" target="_blank" rel="noopener">Character Certificate <span class="arr" aria-hidden="true">↗</span></a>
+            <span class="stamp">Powered by Doc Soft</span>
           </div>
         </div>
       </article>
@@ -617,7 +642,7 @@ footer{border-top:1px solid var(--line);padding:36px 0 44px}
       </div>
       <div class="reveal">
         <div class="svc-row"><h3>Business Management Systems</h3><div><p>One system for the counter, the stock room and the month-end accounts, instead of separate books that never agree.</p><ul class="cap-list"><li>POS and billing</li><li>Inventory and stock</li><li>Accounting and financial reports</li><li>Supplier and customer management</li><li>Employee management and attendance</li></ul><p class="cap-link"><a class="text-link" data-track="service_click" data-section="business-management-software" data-location="capabilities" href="/business-management-software.html">Business management software <span class="arr" aria-hidden="true">↗</span></a></p></div></div>
-        <div class="svc-row"><h3>Websites &amp; E-commerce</h3><div><p>Fast sites that show your work, answer the obvious questions, and bring customers in decided.</p><ul class="cap-list"><li>Business websites</li><li>Product catalogues</li><li>Online ordering</li><li>Customer enquiry systems</li></ul><p class="cap-link"><a class="text-link" data-track="service_click" data-section="websites-ecommerce" data-location="capabilities" href="/websites-ecommerce.html">Websites &amp; e-commerce <span class="arr" aria-hidden="true">↗</span></a></p></div></div>
+        <div class="svc-row"><h3>Websites &amp; E-commerce</h3><div><p>Fast sites that show your work, answer the obvious questions, and bring customers in decided.</p><ul class="cap-list"><li>Business websites</li><li>Product catalogues</li><li>Online ordering</li><li>Customer enquiry systems</li><li>Document-generator tools and PDF workflows</li></ul><p class="cap-link"><a class="text-link" data-track="service_click" data-section="websites-ecommerce" data-location="capabilities" href="/websites-ecommerce.html">Websites &amp; e-commerce <span class="arr" aria-hidden="true">↗</span></a></p></div></div>
         <div class="svc-row"><h3>Automation &amp; AI</h3><div><p>The repetitive steps between enquiry, job and payment, automated away.</p><ul class="cap-list"><li>Workflow automation</li><li>Data processing</li><li>AI-assisted business tools</li><li>API integrations</li></ul><p class="cap-link"><a class="text-link" data-track="service_click" data-section="automation-ai" data-location="capabilities" href="/automation-ai.html">Automation &amp; AI <span class="arr" aria-hidden="true">↗</span></a></p></div></div>
         <div class="svc-row"><h3>Healthcare Technology</h3><div><p>Lab and clinic systems designed by someone trained in medicine, with records kept clean from registration to report.</p><ul class="cap-list"><li>Laboratory information systems</li><li>Patient management</li><li>Test reporting</li><li>Multi-branch laboratory management</li></ul><p class="cap-link"><a class="text-link" data-track="service_click" data-section="healthcare-software" data-location="capabilities" href="/healthcare-software.html">Healthcare software <span class="arr" aria-hidden="true">↗</span></a></p></div></div>
         <div class="svc-also">
@@ -716,6 +741,7 @@ footer{border-top:1px solid var(--line);padding:36px 0 44px}
           <h3>An MBBS graduate who <em>builds</em> business software.</h3>
           <p>I’m <strong>Zulqarnain</strong>, an MBBS graduate of Kyrgyz State Medical Academy, Bishkek (2021–2026), now based in Gujranwala. I am not in clinical practice. Medicine taught me to work from evidence and keep clean records; software is where I apply both.</p>
           <p>I build with <strong>Python, web development, automation and AI tools</strong>. I also run a lead-generation service on Fiverr and own and operate <a data-track="outbound_click" data-location="about" href="https://crystalskinpharma.com" target="_blank" rel="noopener">Crystal Skin Pharma</a>. Doc Soft is where that work comes together.</p>
+          <p>I also maintain a suite of free document tools used by KGMA students to generate draft letters and certificates.</p>
           <p class="availability">Available for new projects. Remote, in Urdu or English.</p>
         </div>
       </div>
